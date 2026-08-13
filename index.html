@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milemark: Running Pace Calculator</title>
+<meta name="description" content="Convert running pace between min/km and min/mile instantly, see your speed and finish times, and pin your target pace to your Lock Screen. No account, no backend, no tracking.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  :root { color-scheme: light dark; --accent: #FF6B00; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #111; }
+    a { color: #ff8a3d; }
+    .feature { background: #1c1c1c; border-color: #333; }
+    footer { border-top-color: #2a2a2a; }
+  }
+  a { color: var(--accent); }
+
+  header.hero { text-align: center; margin-bottom: 3rem; }
+  .logo {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    margin-bottom: 1.25rem;
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 0.4rem; }
+  .tagline { color: #767676; font-size: 1.05rem; margin: 0 0 1.75rem; }
+
+  .store-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    transition: opacity 0.15s ease;
+  }
+  .store-badge:hover { opacity: 0.88; }
+
+  h2.section-title {
+    font-size: 1.2rem;
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.75rem;
+  }
+  .feature {
+    background: #f6f6f6;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+  }
+  .feature strong { display: block; margin-bottom: 0.2rem; }
+  .feature span { color: #767676; font-size: 0.92rem; }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e0e0e0;
+    color: #767676;
+    font-size: 0.85rem;
+  }
+  footer nav { margin-bottom: 0.5rem; }
+  footer nav a { color: inherit; text-decoration: underline; margin-right: 1.25rem; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="assets/logo.png" alt="Milemark app icon">
+  <h1>Milemark: Running Pace Calculator</h1>
+  <p class="tagline">Convert running pace instantly. No account, no backend, no tracking.</p>
+  <a class="store-badge" href="#" aria-label="Download Milemark on the App Store">
+    Download on the App Store
+  </a>
+</header>
+
+<h2 class="section-title">Key features</h2>
+<ul class="features">
+  <li class="feature">
+    <strong>Convert pace instantly</strong>
+    <span>Min/km to min/mile, live as you type.</span>
+  </li>
+  <li class="feature">
+    <strong>Track your speed</strong>
+    <span>See the same pace in km/h and mph.</span>
+  </li>
+  <li class="feature">
+    <strong>See your finish time</strong>
+    <span>Live projections for 5K, 10K, half, and full marathon.</span>
+  </li>
+  <li class="feature">
+    <strong>Pin your pace</strong>
+    <span>Save a target pace to your Lock Screen and Home Screen widget.</span>
+  </li>
+</ul>
+
+<footer>
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="mailto:neilbrazil83+apps@gmail.com">Support</a>
+  </nav>
+  Milemark: Running Pace Calculator is made by Neil Brazil. Not affiliated with Apple
+  Inc. App Store is a trademark of Apple Inc.
+</footer>
+
+</body>
+</html>
