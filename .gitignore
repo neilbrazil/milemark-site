@@ -1,0 +1,5 @@
+# Full-resolution store originals. Kept on disk so screenshots can be re-derived
+# without a round trip, but not committed: 5.7 MB of assets nothing links to, in
+# a repo GitHub Pages serves publicly. Re-fetch them with the iTunes lookup
+# command recorded in ../milemark-site-src/app.md.
+assets/full/
